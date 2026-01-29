@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: #FAF7F2;
+  color: #2C2416;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #C4A77D;
+  color: white;
+}
